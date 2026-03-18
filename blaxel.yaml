@@ -1,0 +1,15 @@
+name: openclaw-canary
+type: sandbox
+runtime: python3
+entrypoint: "uvicorn main:app --host 0.0.0.0 --port 8000"
+port: 8000
+env:
+  - OPENAI_API_KEY
+  - OPIK_API_KEY
+  - BLAXEL_API_KEY
+  - TELEGRAM_BOT_TOKEN
+  - TELEGRAM_CHAT_ID
+  - OPENCLAW_GATEWAY
+resources:
+  memory: 512Mi
+  cpu: 0.5

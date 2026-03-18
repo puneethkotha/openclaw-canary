@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+opik
+python-dotenv
+requests
+httpx
